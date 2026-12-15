@@ -24,7 +24,7 @@ import { initMailLinks } from '../email.js';
 import { initBookSection, slugFor, spacesAsPercent20 } from '../book.js';
 import { readHandoff, flushOutbox } from '../lead.js';
 
-const EVENT_URL = 'https://calendly.com/bradley-hart/30min';
+const EVENT_URL = 'https://calendly.com/bradley-hart/1-on-1-with-bradley';
 
 function bookingUrl(handoff) {
   const url = new URL(EVENT_URL);
