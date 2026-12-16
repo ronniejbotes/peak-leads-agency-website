@@ -38,7 +38,7 @@
           "description": "Should you block AI crawlers? For most trade businesses, no. What GPTBot, Google-Extended and the other bots do, and how to check what your site blocks.",
           "image": "https://peakleads.agency/assets/images/blog-ai-crawlers-verdict.jpg",
           "datePublished": "2026-10-06",
-          "dateModified": "2026-10-06",
+          "dateModified": "2026-12-16",
           "author": {
             "@type": "Organization",
             "@id": "https://peakleads.agency/#organization",
@@ -198,9 +198,9 @@
         </div>
 
         <h2>Does blocking Google-Extended take you out of Google?</h2>
-        <p>No. Google's <a href="https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers" rel="noopener">list of its common crawlers</a> calls Google-Extended a standalone product token. It has no crawler of its own. It controls whether content Google has crawled may be used for two things. One is training future Gemini models. The other is grounding, which means feeding content from the Search index to Gemini while it answers, in the Gemini app and on Google's Vertex AI. On Search, Google is direct: &quot;Google-Extended does not impact a site's inclusion in Google Search nor is it used as a ranking signal in Google Search.&quot;</p>
+        <p>No. Google's <a href="https://developers.google.com/crawling/docs/google-extended" rel="noopener">page on Google-Extended</a> calls it a standalone product token. It has no crawler of its own. It controls whether content Google has crawled may be used to train future Gemini models, and for grounding, which means feeding content from the Search index to Gemini while it answers, in the Gemini app and Google's other generative AI products outside Search. On Search, Google is direct: &quot;Google-Extended doesn't impact a site's inclusion in Google Search nor is it used as a ranking signal in Google Search.&quot;</p>
         <p>So blocking it costs you no rankings, but it is not a pure training switch: it covers grounding in the Gemini app too.</p>
-        <p>Nor does it control AI Overviews or AI Mode. Those are part of Search, and Google's page on <a href="https://developers.google.com/search/docs/appearance/ai-features" rel="noopener">AI features and your website</a> says robots.txt rules for Googlebot are the control there. Block Google-Extended and you can still appear in AI Overviews. Block Googlebot to avoid them and Google stops crawling your site for Search altogether. If that has happened by mistake, see <a href="/blog/new-website-not-showing-on-google/">why a new website does not show up on Google</a>.</p>
+        <p>Nor does it keep you out of AI Overviews or AI Mode. Those are part of Search, and Google's <a href="https://developers.google.com/search/docs/crawling-indexing/googlebot" rel="noopener">page on Googlebot</a> says a robots.txt file is how you stop Googlebot crawling your site for Search. Block Google-Extended and you can still appear in AI Overviews. To stay out of AI Overviews and AI Mode, Google offers a <a href="https://support.google.com/webmasters/answer/16908024" rel="noopener">Search generative AI control</a> in Search Console, which leaves the rest of Search alone. Block Googlebot instead and Google stops crawling your site for Search altogether. If that has happened by mistake, see <a href="/blog/new-website-not-showing-on-google/">why a new website does not show up on Google</a>.</p>
         <p>Apple's Applebot-Extended is a similar token. It crawls nothing. Disallow it and, Apple says, your content is opted out of training its models, while your pages can still appear in its search results.</p>
 
         <h2>How do you check if AI bots are blocked on your site?</h2>
